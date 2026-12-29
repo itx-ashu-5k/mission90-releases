@@ -1,11 +1,11 @@
 {
-  "latestVersion": "1.0.3",
-  "versionCode": 4,
-  "changelog": "feat(v1.0.3): obsidian dark theme, dark splash fix, zero-flicker tests, 1-attempt lock, batch notifications, verified 4A dev card, and Phase 1 admin/student fixes",
+  "latestVersion": "1.0.4",
+  "versionCode": 5,
+  "changelog": "fix(android): restore android.intent.category.LAUNCHER in v1.0.4",
   "apks": {
-    "arm64-v8a": "https://github.com/itx-ashu-5k/mission90-releases/releases/download/v1.0.3/Mission90Plus-v1.0.3-arm64-v8a-higher-signed.apk",
-    "armeabi-v7a": "https://github.com/itx-ashu-5k/mission90-releases/releases/download/v1.0.3/Mission90Plus-v1.0.3-armeabi-v7a-lower-signed.apk",
-    "x86_64": "https://github.com/itx-ashu-5k/mission90-releases/releases/download/v1.0.3/Mission90Plus-v1.0.3-x86_64-signed.apk",
-    "universal": "https://github.com/itx-ashu-5k/mission90-releases/releases/download/v1.0.3/Mission90Plus-v1.0.3-universal-signed.apk"
+    "arm64-v8a": "https://github.com/itx-ashu-5k/mission90-releases/releases/download/v1.0.4/Mission90Plus-v1.0.4-arm64-v8a-higher-signed.apk",
+    "armeabi-v7a": "https://github.com/itx-ashu-5k/mission90-releases/releases/download/v1.0.4/Mission90Plus-v1.0.4-armeabi-v7a-lower-signed.apk",
+    "x86_64": "https://github.com/itx-ashu-5k/mission90-releases/releases/download/v1.0.4/Mission90Plus-v1.0.4-x86_64-signed.apk",
+    "universal": "https://github.com/itx-ashu-5k/mission90-releases/releases/download/v1.0.4/Mission90Plus-v1.0.4-universal-signed.apk"
   }
 }
